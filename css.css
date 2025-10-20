@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #facfcf;
+}
+.web {
+  width: 960px;
+}
+.menu {
+  height: 30px;
+  background-color: #420000;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+.menu a:hover {
+  background-color: bisque;
+  list-style-type: none;
+}

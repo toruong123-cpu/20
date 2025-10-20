@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+      .login-box {
+        width: 300px;
+        margin: 100px auto;
+        border: 1px solid #ccc;
+        padding: 20px;
+        box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+      }
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      label {
+        display: inline-block;
+        width: 100px;
+        margin-bottom: 10px;
+      }
+      input[type="text"],
+      input[type="password"] {
+        width: 160px;
+        padding: 5px;
+      }
+      .buttons {
+        text-align: center;
+        margin-top: 15px;
+      }
+      input[type="submit"],
+      input[type="reset"] {
+        padding: 5px 10px;
+        margin: 0 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <div class="login-box">
+        <h1>ĐĂNG NHẬP DIỄN ĐÀN</h1>
+        <label for="name">Tên đăng nhập:</label>
+        <input type="text" id="name" name="name" /><br />
+        <label for="password">Mật khẩu:</label>
+        <input type="text" id="password" name="password" /><br />
+        <input type="submit" value="Đăng nhập" />
+        <input type="submit" value="Phục hồi" />
+      </div>
+    </form>
+  </body>
+</html>
